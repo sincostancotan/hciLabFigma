@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Mamma Mia Ristorante</title>
+  <meta name="description" content="Explore the Mamma Mia menu — antipasti, handmade pasta, wood-fired pizza, risotto, desserts and drinks, handcrafted daily." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,700;1,9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-name">Mamma Mia</span>
+        <span class="navbar__logo-sep"></span>
+        <span class="navbar__logo-sub">Ristorante</span>
+      </a>
+      <nav class="navbar__links" aria-label="Main navigation">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link active">Menu</a>
+        <a href="rewards.html" class="navbar__link">Rewards</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+      </nav>
+      <a href="order.html" class="navbar__cta">Order Now</a>
+      <button class="navbar__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <button class="navbar__mobile-close" aria-label="Close menu">&times;</button>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== TYPOGRAPHIC MASTHEAD ===== -->
+    <section class="masthead">
+      <div class="masthead__inner">
+        <h1 class="masthead__title">Our Menu</h1>
+        <p class="masthead__subtitle">10+ dishes, handcrafted daily.</p>
+      </div>
+      <span class="masthead__deco" aria-hidden="true">MENU</span>
+    </section>
+
+    <!-- ===== MOBILE PILL TABS ===== -->
+    <div class="menu-tabs" role="tablist" aria-label="Filter menu by category">
+      <button class="menu-tabs__btn active" data-filter="all">All</button>
+      <button class="menu-tabs__btn" data-filter="antipasti">Antipasti</button>
+      <button class="menu-tabs__btn" data-filter="pasta">Pasta</button>
+      <button class="menu-tabs__btn" data-filter="pizza">Pizza</button>
+      <button class="menu-tabs__btn" data-filter="risotto">Risotto</button>
+      <button class="menu-tabs__btn" data-filter="main">Mains</button>
+      <button class="menu-tabs__btn" data-filter="dessert">Dessert</button>
+      <button class="menu-tabs__btn" data-filter="drinks">Drinks</button>
+    </div>
+
+    <!-- ===== SIDEBAR + GRID ===== -->
+    <div class="menu-layout">
+      <!-- Sidebar -->
+      <aside class="menu-sidebar">
+        <h2 class="menu-sidebar__heading">Filter by Category</h2>
+        <nav class="menu-filter" aria-label="Menu categories">
+          <button class="menu-filter__btn active" data-filter="all">All</button>
+          <button class="menu-filter__btn" data-filter="antipasti">Antipasti</button>
+          <button class="menu-filter__btn" data-filter="pasta">Pasta</button>
+          <button class="menu-filter__btn" data-filter="pizza">Pizza</button>
+          <button class="menu-filter__btn" data-filter="risotto">Risotto</button>
+          <button class="menu-filter__btn" data-filter="main">Mains</button>
+          <button class="menu-filter__btn" data-filter="dessert">Dessert</button>
+          <button class="menu-filter__btn" data-filter="drinks">Drinks</button>
+        </nav>
+        <div class="menu-sidebar__divider"></div>
+        <p class="menu-sidebar__nudge">Found something you like?</p>
+        <a href="order.html" class="btn btn-primary btn-sm">Order Now &rarr;</a>
+      </aside>
+
+      <!-- Content -->
+      <section class="menu-content">
+        <!-- Featured card -->
+        <article class="menu-card menu-card--featured menu-content__featured" data-category="pasta">
+          <div class="menu-card__media">
+            <img class="menu-card__img" src="https://picsum.photos/seed/pasta1/600/400" alt="Tagliatelle al Ragù" />
+            <span class="menu-card__tag">Pasta</span>
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">Tagliatelle al Ragù</h3>
+            <p class="menu-card__desc">Slow-cooked Bolognese meat ragù on fresh egg tagliatelle, simmered for hours the traditional way — our most ordered dish.</p>
+            <div class="menu-card__footer">
+              <span class="menu-card__price">Rp 110.000</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Grid -->
+        <div class="menu-grid">
+          <article class="menu-card" data-category="antipasti">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/bruschetta/600/400" alt="Bruschetta al Pomodoro" />
+              <span class="menu-card__tag">Antipasti</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Bruschetta al Pomodoro</h3>
+              <p class="menu-card__desc">Toasted ciabatta with ripe tomatoes, fresh basil, extra virgin olive oil.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 55.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="pasta">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/cacio/600/400" alt="Cacio e Pepe" />
+              <span class="menu-card__tag">Pasta</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Cacio e Pepe</h3>
+              <p class="menu-card__desc">Roman pasta with aged Pecorino Romano and cracked black pepper.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 95.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/pizza1/600/400" alt="Pizza Margherita" />
+              <span class="menu-card__tag">Pizza</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Pizza Margherita</h3>
+              <p class="menu-card__desc">San Marzano tomato, fior di latte, fresh basil, extra virgin olive oil.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 90.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/quattro/600/400" alt="Pizza Quattro Formaggi" />
+              <span class="menu-card__tag">Pizza</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Pizza Quattro Formaggi</h3>
+              <p class="menu-card__desc">Four-cheese blend: mozzarella, Gorgonzola, Fontina, Parmigiano.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 115.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="risotto">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/risotto1/600/400" alt="Risotto ai Funghi" />
+              <span class="menu-card__tag">Risotto</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Risotto ai Funghi</h3>
+              <p class="menu-card__desc">Creamy Carnaroli rice with porcini mushrooms, Parmigiano, white wine.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 120.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/ossobuco/600/400" alt="Ossobuco alla Milanese" />
+              <span class="menu-card__tag">Mains</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Ossobuco alla Milanese</h3>
+              <p class="menu-card__desc">Braised veal shank with gremolata on saffron risotto.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 175.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="dessert">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/tiramisu1/600/400" alt="Tiramisù" />
+              <span class="menu-card__tag">Dessert</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Tiramisù</h3>
+              <p class="menu-card__desc">Classic mascarpone cream, espresso-soaked ladyfingers, dark cocoa.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 65.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="dessert">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/pannacotta/600/400" alt="Panna Cotta" />
+              <span class="menu-card__tag">Dessert</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Panna Cotta</h3>
+              <p class="menu-card__desc">Silky vanilla cream with wild berry coulis.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 60.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/limonata/600/400" alt="Limonata Italiana" />
+              <span class="menu-card__tag">Drinks</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Limonata Italiana</h3>
+              <p class="menu-card__desc">Fresh lemon juice, sparkling water, cane sugar, mint.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 40.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-empty">No dishes in this category yet.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">Mamma Mia</p>
+          <p class="footer__brand-tagline">Where every dish tells a story.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="rewards.html">Rewards</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Visit Us</h3>
+          <div class="footer__contact">
+            <p>Via dei Mulini 12, Positano, Italy</p>
+            <p>+39 089 123 4567</p>
+            <p>Mon–Sun · 11:00 – 23:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mamma Mia Ristorante · Made with &#9829; in Italy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu-filter.js"></script>
+</body>
+</html>

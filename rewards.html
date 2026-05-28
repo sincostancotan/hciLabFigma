@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rewards — Mamma Mia Ristorante</title>
+  <meta name="description" content="Join Mamma Mia Rewards — earn points with every meal and redeem exclusive perks from free desserts to a private chef's table." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,700;1,9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/rewards.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-name">Mamma Mia</span>
+        <span class="navbar__logo-sep"></span>
+        <span class="navbar__logo-sub">Ristorante</span>
+      </a>
+      <nav class="navbar__links" aria-label="Main navigation">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="rewards.html" class="navbar__link active">Rewards</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+      </nav>
+      <a href="order.html" class="navbar__cta">Order Now</a>
+      <button class="navbar__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <button class="navbar__mobile-close" aria-label="Close menu">&times;</button>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="rewards.html" class="active">Rewards</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== LOYALTY CARD HERO ===== -->
+    <section class="rewards-hero">
+      <div class="rewards-hero__left">
+        <p class="rewards-hero__eyebrow">Loyalty Program</p>
+        <h1 class="rewards-hero__title">Mamma Mia Rewards</h1>
+        <p class="rewards-hero__body">Earn points with every meal. Redeem for exclusive rewards — from free desserts to a private chef's table.</p>
+        <a href="order.html" class="btn btn-primary btn-lg">Join Now — It's Free</a>
+      </div>
+      <div class="rewards-hero__right">
+        <div class="loyalty-card">
+          <span class="loyalty-card__circle" aria-hidden="true"></span>
+          <span class="loyalty-card__circle loyalty-card__circle--2" aria-hidden="true"></span>
+          <div class="loyalty-card__brand">
+            <p class="loyalty-card__brand-name">MAMMA MIA</p>
+            <p class="loyalty-card__brand-sub">Ristorante Rewards</p>
+          </div>
+          <span class="loyalty-card__chip" aria-hidden="true"></span>
+          <p class="loyalty-card__number">●●●● ●●●● ●●●● 1987</p>
+          <div class="loyalty-card__meta">
+            <span>Member Since 2025</span>
+            <span>&#8734; Points</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VERTICAL TIMELINE — HOW IT WORKS ===== -->
+    <section class="rewards-steps">
+      <div class="container">
+        <div class="rewards-steps__header">
+          <h2 class="section-title">How It Works</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__node">1</span>
+            <h3 class="timeline__title">Dine or Order</h3>
+            <p class="timeline__desc">Visit us in-store or place an online order anytime.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__node">2</span>
+            <h3 class="timeline__title">Earn Points</h3>
+            <p class="timeline__desc">Automatically earn 1 point for every Rp 1.000 spent.</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__node">3</span>
+            <h3 class="timeline__title">Redeem Rewards</h3>
+            <p class="timeline__desc">Exchange points for free dishes, discounts, and exclusive experiences.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== TIER SYSTEM + SCROLLER ===== -->
+    <section class="tiers">
+      <div class="container">
+        <div class="tier-bar">
+          <div class="tier-pill tier-pill--bronze">
+            <p class="tier-pill__name">Bronze</p>
+            <p class="tier-pill__range">0 – 499 PTS</p>
+          </div>
+          <div class="tier-pill tier-pill--silver">
+            <p class="tier-pill__name">Silver</p>
+            <p class="tier-pill__range">500 – 1,999 PTS</p>
+          </div>
+          <div class="tier-pill tier-pill--gold">
+            <p class="tier-pill__name">Gold</p>
+            <p class="tier-pill__range">2,000+ PTS</p>
+          </div>
+        </div>
+
+        <div class="scroller__header">
+          <h2 class="section-title">Claim Your Perks</h2>
+        </div>
+      </div>
+
+      <div class="scroller">
+        <button class="scroller__arrow scroller__arrow--left" aria-label="Scroll left">&lsaquo;</button>
+        <div class="scroller__track">
+          <article class="reward-card">
+            <div class="reward-card__icon" aria-hidden="true">&#127854;</div>
+            <h3 class="reward-card__title">Free Dessert</h3>
+            <p class="reward-card__desc">Any dessert from the full menu, once per visit.</p>
+            <span class="reward-card__badge">200 PTS</span>
+          </article>
+          <article class="reward-card">
+            <div class="reward-card__icon" aria-hidden="true">&#128184;</div>
+            <h3 class="reward-card__title">20% Off Your Bill</h3>
+            <p class="reward-card__desc">20% off your entire order total.</p>
+            <span class="reward-card__badge">500 PTS</span>
+          </article>
+          <article class="reward-card">
+            <div class="reward-card__icon" aria-hidden="true">&#127863;</div>
+            <h3 class="reward-card__title">Complimentary Wine</h3>
+            <p class="reward-card__desc">Glass of house-selected Italian wine.</p>
+            <span class="reward-card__badge">350 PTS</span>
+          </article>
+          <article class="reward-card">
+            <div class="reward-card__icon" aria-hidden="true">&#127874;</div>
+            <h3 class="reward-card__title">Birthday Special</h3>
+            <p class="reward-card__desc">Complimentary main course during your birthday month.</p>
+            <span class="reward-card__badge">FREE</span>
+          </article>
+          <article class="reward-card reward-card--exclusive">
+            <span class="reward-card__exclusive-tag">Exclusive</span>
+            <div class="reward-card__icon" aria-hidden="true">&#128075;</div>
+            <h3 class="reward-card__title">Chef's Table Experience</h3>
+            <p class="reward-card__desc">A private dinner prepared by our head chef.</p>
+            <span class="reward-card__badge">2000 PTS</span>
+          </article>
+        </div>
+        <button class="scroller__arrow scroller__arrow--right" aria-label="Scroll right">&rsaquo;</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">Mamma Mia</p>
+          <p class="footer__brand-tagline">Where every dish tells a story.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="rewards.html">Rewards</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Visit Us</h3>
+          <div class="footer__contact">
+            <p>Via dei Mulini 12, Positano, Italy</p>
+            <p>+39 089 123 4567</p>
+            <p>Mon–Sun · 11:00 – 23:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mamma Mia Ristorante · Made with &#9829; in Italy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/rewards.js"></script>
+</body>
+</html>

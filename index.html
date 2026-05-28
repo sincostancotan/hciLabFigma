@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamma Mia Ristorante — Authentic Italian Flavors</title>
+  <meta name="description" content="Mamma Mia Ristorante — authentic Italian restaurant serving handmade pasta, wood-fired pizza, risotto and classic dishes since 1987." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,700;1,9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-name">Mamma Mia</span>
+        <span class="navbar__logo-sep"></span>
+        <span class="navbar__logo-sub">Ristorante</span>
+      </a>
+      <nav class="navbar__links" aria-label="Main navigation">
+        <a href="index.html" class="navbar__link active">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="rewards.html" class="navbar__link">Rewards</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+      </nav>
+      <a href="order.html" class="navbar__cta">Order Now</a>
+      <button class="navbar__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <button class="navbar__mobile-close" aria-label="Close menu">&times;</button>
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== SPLIT-SCREEN HERO ===== -->
+    <section class="hero">
+      <div class="hero__left">
+        <p class="hero__eyebrow">Since 1987 · Positano, Italy</p>
+        <h1 class="hero__headline">Authentic<br />Italian<br />Flavors</h1>
+        <p class="hero__subtitle">Handmade pasta, wood-fired pizza, and family recipes passed down through generations.</p>
+        <div class="hero__ctas">
+          <a href="menu.html" class="btn btn-primary btn-lg">Explore Menu &rarr;</a>
+          <a href="order.html" class="btn btn-ghost-light btn-lg">Order Now</a>
+        </div>
+        <div class="hero__scroll">
+          <span class="hero__scroll-line"></span>
+          <span class="hero__scroll-text">Scroll to Discover</span>
+        </div>
+      </div>
+      <div class="hero__right">
+        <img class="hero__image" src="https://picsum.photos/seed/fulltable/720/900" alt="A full table spread of authentic Italian dishes" />
+        <div class="hero__review">
+          <span class="hero__review-star" aria-hidden="true">&#9733;</span>
+          <div>
+            <p class="hero__review-score">4.9 / 5.0</p>
+            <p class="hero__review-count">2,400+ Reviews</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS STRIP ===== -->
+    <section class="stats" aria-label="Restaurant statistics">
+      <div class="stats__inner">
+        <div class="stats__item">
+          <p class="stats__number">1987</p>
+          <p class="stats__label">Founded in Positano</p>
+        </div>
+        <div class="stats__item">
+          <p class="stats__number">3</p>
+          <p class="stats__label">Continents We Serve</p>
+        </div>
+        <div class="stats__item">
+          <p class="stats__number">10+</p>
+          <p class="stats__label">Signature Dishes</p>
+        </div>
+        <div class="stats__item">
+          <p class="stats__number">50,000+</p>
+          <p class="stats__label">Orders Delivered</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE TICKER ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">Handmade Pasta&nbsp; · &nbsp;Fresh Ingredients&nbsp; · &nbsp;Napoli Since 1987&nbsp; · &nbsp;Wood-Fired Pizza&nbsp; · &nbsp;Authentic Recipes&nbsp; · &nbsp;Risotto Cremoso&nbsp; · &nbsp;Tiramisu Originale&nbsp; · &nbsp;</span>
+        <span class="marquee__item">Handmade Pasta&nbsp; · &nbsp;Fresh Ingredients&nbsp; · &nbsp;Napoli Since 1987&nbsp; · &nbsp;Wood-Fired Pizza&nbsp; · &nbsp;Authentic Recipes&nbsp; · &nbsp;Risotto Cremoso&nbsp; · &nbsp;Tiramisu Originale&nbsp; · &nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ===== EDITORIAL DISH SHOWCASE ===== -->
+    <section class="showcase">
+      <div class="container">
+        <div class="showcase__header">
+          <p class="eyebrow">Customer Favorites</p>
+          <h2 class="section-title">Most Popular</h2>
+          <p class="section-subtitle">Dishes our guests order again and again.</p>
+        </div>
+
+        <div class="showcase__grid">
+          <!-- Featured card -->
+          <article class="menu-card menu-card--featured showcase__featured">
+            <div class="menu-card__media">
+              <img class="menu-card__img" src="https://picsum.photos/seed/pasta1/600/400" alt="Tagliatelle al Ragù" />
+              <span class="menu-card__tag">Pasta</span>
+            </div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Tagliatelle al Ragù</h3>
+              <p class="menu-card__desc">Slow-cooked Bolognese meat ragù on fresh egg tagliatelle, simmered for hours the traditional way.</p>
+              <div class="menu-card__footer">
+                <span class="menu-card__price">Rp 110.000</span>
+                <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stack -->
+          <div class="showcase__stack">
+            <article class="menu-card">
+              <div class="menu-card__media">
+                <img class="menu-card__img" src="https://picsum.photos/seed/pizza1/600/400" alt="Pizza Margherita" />
+                <span class="menu-card__tag">Pizza</span>
+              </div>
+              <div class="menu-card__body">
+                <h3 class="menu-card__name">Pizza Margherita</h3>
+                <p class="menu-card__desc">San Marzano tomato, fior di latte, fresh basil, extra virgin olive oil.</p>
+                <div class="menu-card__footer">
+                  <span class="menu-card__price">Rp 90.000</span>
+                  <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+                </div>
+              </div>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card__media">
+                <img class="menu-card__img" src="https://picsum.photos/seed/tiramisu1/600/400" alt="Tiramisù" />
+                <span class="menu-card__tag">Dessert</span>
+              </div>
+              <div class="menu-card__body">
+                <h3 class="menu-card__name">Tiramisù</h3>
+                <p class="menu-card__desc">Classic mascarpone cream, espresso-soaked ladyfingers, dark cocoa.</p>
+                <div class="menu-card__footer">
+                  <span class="menu-card__price">Rp 65.000</span>
+                  <a href="order.html" class="btn btn-primary btn-sm">Order &rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="showcase__cta">
+          <a href="menu.html" class="btn btn-secondary">View Full Menu &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ZIGZAG STORY ===== -->
+    <section class="zigzag">
+      <div class="zigzag__block">
+        <div class="zigzag__media">
+          <img src="https://picsum.photos/seed/restaurant1/800/600" alt="The interior of Mamma Mia Ristorante" />
+        </div>
+        <div class="zigzag__text">
+          <p class="eyebrow">Our Story</p>
+          <h3 class="zigzag__headline">Born from a grandmother's kitchen.</h3>
+          <p class="zigzag__body">In the coastal town of Positano, founder Marco Rossi grew up watching his grandmother turn simple ingredients into unforgettable meals. That spirit lives on in every plate we serve.</p>
+          <a href="about.html" class="btn btn-secondary">Read Our Story &rarr;</a>
+        </div>
+      </div>
+
+      <div class="zigzag__block">
+        <div class="zigzag__text zigzag__text--dark">
+          <blockquote class="zigzag__quote">"Food is love made edible."</blockquote>
+          <p class="zigzag__attribution">— Marco Rossi, Founder</p>
+          <p class="zigzag__excerpt">Every morning our chefs arrive before dawn to prepare fresh pasta dough, slow-cook the ragù, and source the finest local produce. No shortcuts. No compromises.</p>
+        </div>
+        <div class="zigzag__media">
+          <img src="https://picsum.photos/seed/pasta1/800/600" alt="A plate of freshly made pasta" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPLIT CTA BANNER ===== -->
+    <section class="split-cta">
+      <div class="split-cta__panel split-cta__panel--green">
+        <p class="split-cta__eyebrow">Explore</p>
+        <h2 class="split-cta__heading">View Our Menu</h2>
+        <a href="menu.html" class="btn btn-white">Browse Dishes &rarr;</a>
+      </div>
+      <div class="split-cta__panel split-cta__panel--dark">
+        <p class="split-cta__eyebrow">Ready to Eat?</p>
+        <h2 class="split-cta__heading">Order Now</h2>
+        <a href="order.html" class="btn btn-primary btn-lg">Place Order &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">Mamma Mia</p>
+          <p class="footer__brand-tagline">Where every dish tells a story.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="rewards.html">Rewards</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Visit Us</h3>
+          <div class="footer__contact">
+            <p>Via dei Mulini 12, Positano, Italy</p>
+            <p>+39 089 123 4567</p>
+            <p>Mon–Sun · 11:00 – 23:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mamma Mia Ristorante · Made with &#9829; in Italy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

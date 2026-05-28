@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order — Mamma Mia Ristorante</title>
+  <meta name="description" content="Reserve a table, order for pickup, or schedule a delivery from Mamma Mia Ristorante. A few quick steps and dinner is served." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,700;1,9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/order.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-name">Mamma Mia</span>
+        <span class="navbar__logo-sep"></span>
+        <span class="navbar__logo-sub">Ristorante</span>
+      </a>
+      <nav class="navbar__links" aria-label="Main navigation">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="rewards.html" class="navbar__link">Rewards</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+      </nav>
+      <a href="order.html" class="navbar__cta active">Order Now</a>
+      <button class="navbar__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <button class="navbar__mobile-close" aria-label="Close menu">&times;</button>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="rewards.html">Rewards</a>
+      <a href="about.html">About Us</a>
+      <a href="order.html" class="active">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HEADER + STEP INDICATOR ===== -->
+    <section class="order-header">
+      <div class="container">
+        <p class="order-header__eyebrow">Reserve · Pickup · Delivery</p>
+        <h1 class="order-header__title">Place Your Order</h1>
+        <p class="order-header__subtitle">A few quick steps and dinner is served.</p>
+        <div class="step-indicator" role="list">
+          <div class="step-indicator__item active" role="listitem">
+            <p class="step-indicator__label">Step 1</p>
+            <p class="step-indicator__title">Service</p>
+          </div>
+          <span class="step-indicator__arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-indicator__item" role="listitem">
+            <p class="step-indicator__label">Step 2</p>
+            <p class="step-indicator__title">Details</p>
+          </div>
+          <span class="step-indicator__arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-indicator__item" role="listitem">
+            <p class="step-indicator__label">Step 3</p>
+            <p class="step-indicator__title">Schedule</p>
+          </div>
+          <span class="step-indicator__arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-indicator__item" role="listitem">
+            <p class="step-indicator__label">Step 4</p>
+            <p class="step-indicator__title">Review</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ORDER LAYOUT ===== -->
+    <section class="order-main">
+      <div class="order-layout">
+
+        <!-- Left: form -->
+        <div class="order-form-col">
+          <form id="order-form" class="order-form" novalidate>
+
+            <!-- STEP 1: Service -->
+            <div class="form-step active" data-step="1">
+              <h2 class="form-step__title">How would you like to dine?</h2>
+              <div class="field">
+                <span class="field__label">Choose a service</span>
+                <div class="service-options">
+                  <label class="service-option">
+                    <input type="radio" name="service-type" value="Dine-In Reservation" required />
+                    <span class="service-option__label">Dine-In</span>
+                  </label>
+                  <label class="service-option">
+                    <input type="radio" name="service-type" value="Pickup" />
+                    <span class="service-option__label">Pickup</span>
+                  </label>
+                  <label class="service-option">
+                    <input type="radio" name="service-type" value="Delivery" />
+                    <span class="service-option__label">Delivery</span>
+                  </label>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="occasion">Occasion <span class="field__hint">(optional)</span></label>
+                <select class="select" id="occasion" name="occasion">
+                  <option value="">Just a great meal</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Business Dinner</option>
+                  <option>Date Night</option>
+                  <option>Celebration</option>
+                </select>
+              </div>
+              <div class="form-nav form-nav--end">
+                <button type="button" class="btn btn-primary" data-action="next">Continue</button>
+              </div>
+            </div>
+
+            <!-- STEP 2: Details -->
+            <div class="form-step" data-step="2">
+              <h2 class="form-step__title">Your details</h2>
+              <div class="field">
+                <label class="field__label" for="name">Full name</label>
+                <input class="input" type="text" id="name" name="name" placeholder="Sofia Russo" required />
+                <p class="field__error">Please enter your name.</p>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field__label" for="phone">Phone</label>
+                  <input class="input" type="tel" id="phone" name="phone" placeholder="+39 089 123 4567" required />
+                  <p class="field__error">Please enter a phone number.</p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="email">Email</label>
+                  <input class="input" type="email" id="email" name="email" placeholder="sofia@email.com" required />
+                  <p class="field__error">Please enter a valid email.</p>
+                </div>
+              </div>
+              <div class="form-nav">
+                <button type="button" class="btn btn-ghost" data-action="back">Back</button>
+                <button type="button" class="btn btn-primary" data-action="next">Continue</button>
+              </div>
+            </div>
+
+            <!-- STEP 3: Schedule -->
+            <div class="form-step" data-step="3">
+              <h2 class="form-step__title">When &amp; how many?</h2>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field__label" for="date">Date</label>
+                  <input class="input" type="date" id="date" name="date" required />
+                  <p class="field__error">Please pick a date.</p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="time">Time</label>
+                  <input class="input" type="time" id="time" name="time" required />
+                  <p class="field__error">Please pick a time.</p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="party-size">Guests / Quantity</label>
+                <select class="select" id="party-size" name="party-size" required>
+                  <option value="">Select…</option>
+                  <option>1</option><option>2</option><option>3</option>
+                  <option>4</option><option>5</option><option>6</option>
+                  <option>7</option><option>8</option><option>9+</option>
+                </select>
+                <p class="field__error">Please choose a quantity.</p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="notes">Special requests <span class="field__hint">(optional)</span></label>
+                <textarea class="textarea" id="notes" name="notes" placeholder="Allergies, seating preferences, dietary needs…"></textarea>
+              </div>
+              <div class="form-nav">
+                <button type="button" class="btn btn-ghost" data-action="back">Back</button>
+                <button type="button" class="btn btn-primary" data-action="next">Review Order</button>
+              </div>
+            </div>
+
+            <!-- STEP 4: Review -->
+            <div class="form-step" data-step="4">
+              <h2 class="form-step__title">Review &amp; confirm</h2>
+              <div id="summary-details" class="review-list"></div>
+              <label class="checkbox" style="margin-top: var(--space-lg);">
+                <input type="checkbox" name="agree" required />
+                <span>I confirm the details above are correct.</span>
+              </label>
+              <button type="submit" class="btn btn-primary btn-submit">Confirm Order</button>
+              <div class="form-nav" style="margin-top: var(--space-md);">
+                <button type="button" class="btn btn-ghost" data-action="back">Back</button>
+              </div>
+            </div>
+
+          </form>
+
+          <!-- Success state -->
+          <div id="order-success" class="order-success" role="status" aria-live="polite">
+            <div class="order-success__icon" aria-hidden="true">&#10003;</div>
+            <h2 class="order-success__title">Grazie!</h2>
+            <p class="order-success__body">Your order has been received. We&apos;ve sent a confirmation to your email and our team will be in touch shortly.</p>
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+          </div>
+        </div>
+
+        <!-- Right: sticky summary -->
+        <aside class="order-summary-col">
+          <div class="summary">
+            <p class="summary__heading">Order Summary</p>
+            <div class="summary__divider"></div>
+            <p class="summary__group-label">Service</p>
+            <div class="summary__line">
+              <span class="summary__line-name" id="summary-service">Not selected</span>
+            </div>
+            <p class="summary__group-label" style="margin-top: var(--space-lg);">What happens next</p>
+            <p class="summary__empty">Complete the steps and we&apos;ll confirm your table or order by phone and email.</p>
+            <span class="summary__badge">No payment required online</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand-name">Mamma Mia</p>
+          <p class="footer__brand-tagline">Where every dish tells a story.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="rewards.html">Rewards</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Visit Us</h3>
+          <div class="footer__contact">
+            <p>Via dei Mulini 12, Positano, Italy</p>
+            <p>+39 089 123 4567</p>
+            <p>Mon–Sun · 11:00 – 23:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mamma Mia Ristorante · Made with &#9829; in Italy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/order-form.js"></script>
+</body>
+</html>
